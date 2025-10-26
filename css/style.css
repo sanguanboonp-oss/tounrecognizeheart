@@ -11,8 +11,9 @@
   background-color: #bfeedd; /* สีเขียวพาสเทล */
 }
 
-h3 {
+.h3-f {
   font-family: 'IBM Plex Sans Thai', sans-serif;
+  font-size: 20px;
 }
 
 p {
@@ -33,7 +34,7 @@ h2 {
 
 .h1-sriracha {
     font-family: 'Sriracha', cursive; /* ใช้ฟอนต์ Sriracha */
-    font-size: 48px; /* ขนาดตัวอักษร */
+    font-size: 40px; /* ขนาดตัวอักษร */
     font-weight: normal; /* ใช้ฟอนต์น้ำหนักปกติ */
     text-align: center; /* จัดข้อความให้อยู่ตรงกลาง */
     letter-spacing: 2px; /* การเว้นระยะห่างระหว่างตัวอักษร */
